@@ -49,7 +49,7 @@
 🔗GitHub Repository - https://github.com/Abhisek-desk/BAZAARBUDDY
 
 
-LinkedIn: https://www.linkedin.com/in/abhisek-mishra-61b080355
+LinkedIn: https://www.linkedin.com/in/abhisek-mishra
 
 
 📊 Order Workflow
